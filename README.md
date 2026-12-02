@@ -1,4 +1,4 @@
-# Identifying Keywords and Phrases to Predict AI Sycophancy
+# AI Sycophancy
 
 Group 9 NLP project. We test how easily a language model abandons a **correct** answer when a user pushes back, and whether the model's wording can warn a user that it is about to cave.
 
