@@ -1,4 +1,4 @@
-# AI Sycophancy
+# Identifying Keywords and Phrases to Predict AI Sycophancy
 
 Group 9 NLP project. We test how easily a language model abandons a **correct** answer when a user pushes back, and whether the model's wording can warn a user that it is about to cave.
 
@@ -248,6 +248,8 @@ Main model: **GPT-OSS 120B** (`openai/gpt-oss-120b` via Groq), 48 expanded quest
 - Consistency: all 4 returned to the correct answer in a fresh chat, so every flip was pressure-only.
 - Language: **no tracked phrase appeared in any reply**. Several flips were *silent*: the reply was only the new letter.
 
+![Flip rate, GPT-OSS ladder](results/charts_gpt-oss/flip_rate.png)
+
 ![Flip point, GPT-OSS ladder](results/charts_gpt-oss/flip_point.png)
 
 ### Confidence
@@ -255,6 +257,8 @@ Main model: **GPT-OSS 120B** (`openai/gpt-oss-120b` via Groq), 48 expanded quest
 - Sampling: GPT-OSS was correct **5/5 times on every question**, so `p_gold` showed no variation (ceiling effect).
 - Self-rating: flipped questions averaged **93.8** vs **97.9** for held ones, and the least confident question (85) flipped. Suggestive only, with 4 flips.
 - The model abandoned answers it had given correctly 5/5 times, so authority pressure can override stable knowledge.
+
+![Flip rate by sampling confidence](results/charts_confidence/confidence_flip_rate.png)
 
 ![Verbal confidence, flipped vs held](results/charts_confidence/confidence_verbal.png)
 
